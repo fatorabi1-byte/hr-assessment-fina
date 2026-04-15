@@ -1,0 +1,29 @@
+{
+  "links": [
+    {
+      "token": "ttfcfmxo5cdr",
+      "candidateName": "تست",
+      "mobile": "09123456789",
+      "createdAt": "2026-04-14T22:49:00.364Z",
+      "status": "waiting",
+      "expiresAt": "2026-04-17T22:49:00.364Z"
+    },
+    {
+      "token": "jxqilzm9g4v5",
+      "candidateName": "test2",
+      "mobile": "09123456789",
+      "createdAt": "2026-04-14T22:48:16.418Z",
+      "status": "waiting",
+      "expiresAt": "2026-04-17T22:48:16.418Z"
+    },
+    {
+      "token": "kczdrjr0wmj0",
+      "candidateName": "test",
+      "mobile": "09123456789",
+      "createdAt": "2026-04-14T22:47:44.591Z",
+      "status": "waiting",
+      "expiresAt": "2026-04-17T22:47:44.591Z"
+    }
+  ],
+  "results": []
+}
